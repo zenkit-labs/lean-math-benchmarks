@@ -1,0 +1,2160 @@
+{
+  "benchmark": "FATE-X (Formal Algebra Theorem Evaluation — Extra Hard)",
+  "upstream": "https://github.com/frenzymath/FATE",
+  "total_problems": 100,
+  "proved_count": 92,
+  "formalization_bug_disproof_count": 8,
+  "provable_solve_rate": "100.0%",
+  "toolchains": [
+    "v4.16.0",
+    "v4.19.0"
+  ],
+  "mathlib_revs": {
+    "v4.16.0": "a6276f4c6097675b1cf5ebd49b1146b735f38c02",
+    "v4.19.0": "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+  },
+  "proofs": [
+    {
+      "uid": "fate-x::1",
+      "problem_id": "FATE-X_1",
+      "file": "proofs/FATE-X_1.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "7ac42ae42e20053f41bb7cf27a264dec3a990610d43631877204972af98b85f1",
+      "loc": 138,
+      "checked_theorems": [
+        "isPrincipalIdealRing_of_associated_or_associated:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "isPrincipalIdealRing_of_associated_or_associated": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::10",
+      "problem_id": "FATE-X_10",
+      "file": "proofs/FATE-X_10.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "722fd2c542293b3f0bd983e543e0195546f066c0f7777318266a26fcdf81d60d",
+      "loc": 649,
+      "checked_theorems": [
+        "isPrincipalIdealRing_quot_X_pow_two_plus_Y_pow_two_plus_one:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "isPrincipalIdealRing_quot_X_pow_two_plus_Y_pow_two_plus_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::100",
+      "problem_id": "FATE-X_100",
+      "file": "proofs/FATE-X_100.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "40a6514c61d1c1e54e19603406ba15eae1947a60d085068f072b7f1bf6911937",
+      "loc": 834,
+      "checked_theorems": [
+        "free_of_countably_generated_projective_of_local_infinite_rank:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "free_of_countably_generated_projective_of_local_infinite_rank": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::11",
+      "problem_id": "FATE-X_11",
+      "file": "proofs/FATE-X_11.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "c4473b9cdff6bf597c082755d5a8f6a999e04eea69c47ca77bdc8c5c58c6e77a",
+      "loc": 85,
+      "checked_theorems": [
+        "EuclideanNormNat.remainder_lt:exact_expr",
+        "EuclideanNormNat.mul_left_not_lt:exact_expr",
+        "EuclideanNormNat.quotient_zero:exact_expr",
+        "not_isomorphic_euclideanDomain:exact_expr",
+        "EuclideanNormNat.toNontrivial:exact_expr",
+        "EuclideanNormNat.quotient_mul_add_remainder_eq:exact_expr"
+      ],
+      "checked_orig_decls": 6,
+      "axioms": {
+        "not_isomorphic_euclideanDomain": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::12",
+      "problem_id": "FATE-X_12",
+      "file": "proofs/FATE-X_12.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "0392ca2528f8b88cec0daa1c68e691545fc72b29c70afb997bcac7be79234401",
+      "loc": 531,
+      "checked_theorems": [
+        "isPrincipalIdealRing_of_quadratic_integer_19:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "isPrincipalIdealRing_of_quadratic_integer_19": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::14",
+      "problem_id": "FATE-X_14",
+      "file": "proofs/FATE-X_14.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "66c3c8e2e24ed0e356bd1b1d0bb55e0f27ad4dfd537733780843fe4d59c2bec5",
+      "loc": 70,
+      "checked_theorems": [
+        "isomorphic_real_of_fractionRing_isomorphic_real_of_UFD:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "isomorphic_real_of_fractionRing_isomorphic_real_of_UFD": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::15",
+      "problem_id": "FATE-X_15",
+      "file": "proofs/FATE-X_15.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "b581ce7c282c8d38d661c0b73f5bf537b87bf94df70e7bc16e3972d7294d4139",
+      "loc": 79,
+      "checked_theorems": [
+        "NormalSubgroupCompositionSeries.maximal:exact_expr",
+        "Subgroup.IsMaximalNormal.is_maximal:exact_expr",
+        "exists_swap_stepwiseQuotient:exact_expr",
+        "Subgroup.IsMaximalNormal.le:exact_expr",
+        "Subgroup.IsMaximalNormal.subgroupOf_normal:exact_expr"
+      ],
+      "checked_orig_decls": 9,
+      "axioms": {
+        "exists_swap_stepwiseQuotient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 10,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::16",
+      "problem_id": "FATE-X_16",
+      "file": "proofs/FATE-X_16.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "54d3a34df45f28a486eab91e5bf6f4626681b2f103ffda10406e74522f684e59",
+      "loc": 184,
+      "checked_theorems": [
+        "IsPExtension.toIsGalois:exact_expr",
+        "normalClosure_isPExtension_of_isPExtension:exact_expr",
+        "IsPExtension.rank_eq_pow:exact_expr"
+      ],
+      "checked_orig_decls": 3,
+      "axioms": {
+        "normalClosure_isPExtension_of_isPExtension": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::17",
+      "problem_id": "FATE-X_17",
+      "file": "proofs/FATE-X_17.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "22184378c033c139a8ffdc7fc053d1615aaf81ef1730dd8da455f539ece6df4a",
+      "loc": 711,
+      "checked_theorems": [
+        "countable_index_of_maximal_subfield_sqrt_2_nmem:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "countable_index_of_maximal_subfield_sqrt_2_nmem": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::18",
+      "problem_id": "FATE-X_18",
+      "file": "proofs/FATE-X_18.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "3f97d0bf09ec5a0c95f42df75bd3c84e20f1b5ece5a1519f96219d5b84bf2ec3",
+      "loc": 845,
+      "checked_theorems": [
+        "isEmpty_embedding_intermediateField_of_odd_degree_galois:exact_expr"
+      ],
+      "checked_orig_decls": 8,
+      "axioms": {
+        "isEmpty_embedding_intermediateField_of_odd_degree_galois": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::19",
+      "problem_id": "FATE-X_19",
+      "file": "proofs/FATE-X_19.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "a7b7008bed176308b90306bff40575017983d305599f342d8403a2986e18e7a9",
+      "loc": 1103,
+      "checked_theorems": [
+        "E.proof_1:exact_expr",
+        "galoisGroup_iso_quaternion_group:exact_expr",
+        "E.proof_2:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "galoisGroup_iso_quaternion_group": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 5,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::2",
+      "problem_id": "FATE-X_2",
+      "file": "proofs/FATE-X_2.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "14c7961b59aca306826f6901322a7bbfbdac402ea17e1cb91d7ba26aa36e8e36",
+      "loc": 26,
+      "checked_theorems": [
+        "card_minimal_normal_subgroup_le_2:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "card_minimal_normal_subgroup_le_2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 3,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::20",
+      "problem_id": "FATE-X_20",
+      "file": "proofs/FATE-X_20.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "9ab0e3eedc72270e09edd0fb8cfaac50d3e9876ef71923757b7d862d7a947a26",
+      "loc": 263,
+      "checked_theorems": [
+        "generated_single_elem_of_degree_le_p:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "generated_single_elem_of_degree_le_p": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::21",
+      "problem_id": "FATE-X_21",
+      "file": "proofs/FATE-X_21.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "5c15b5d2e666da22d25d13a98e8d81f5e689d6f763547e2631c9a7fe84fcbc5f",
+      "loc": 95,
+      "checked_theorems": [
+        "intermediateField_rank_eq_ringChar:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "intermediateField_rank_eq_ringChar": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::22",
+      "problem_id": "FATE-X_22",
+      "file": "proofs/FATE-X_22.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "98e9c0b8a9e24909b925ad8ad28dce00d0aa522e88965bdfee723cb18622b313",
+      "loc": 327,
+      "checked_theorems": [
+        "finite_algebraic_integers_of_finite_module:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "finite_algebraic_integers_of_finite_module": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::24",
+      "problem_id": "FATE-X_24",
+      "file": "proofs/FATE-X_24.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "ed0bd3ee6695e943da5817f9bfaf4bf89a44b72f1e681bf6201514207784ad1e",
+      "loc": 504,
+      "checked_theorems": [
+        "galoisGroup_iso_of_distinct_primes:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "galoisGroup_iso_of_distinct_primes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::25",
+      "problem_id": "FATE-X_25",
+      "file": "proofs/FATE-X_25.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "1293cfa1481f379ef8b666dd65aad3e107a949fd4d06d023ac184e1862d74f80",
+      "loc": 1018,
+      "checked_theorems": [
+        "fixedField_eq_algebra_adjoin:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "fixedField_eq_algebra_adjoin": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::26",
+      "problem_id": "FATE-X_26",
+      "file": "proofs/FATE-X_26.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "c623235439d20bdae20f9c2f580c4392da47b053eed94755670989bc3869b698",
+      "loc": 452,
+      "checked_theorems": [
+        "card_one_or_two_of_finite_closed_subgroup_of_absoluteGaloisGroup:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "card_one_or_two_of_finite_closed_subgroup_of_absoluteGaloisGroup": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::27",
+      "problem_id": "FATE-X_27",
+      "file": "proofs/FATE-X_27.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "15887c04f363abe6b538de205346c1a1c5de5957ca4035f6b01be754ee01bb7a",
+      "loc": 215,
+      "checked_theorems": [
+        "isGalois_and_rank_eq_of_isPrimitiveRoot_sq:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "isGalois_and_rank_eq_of_isPrimitiveRoot_sq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::28",
+      "problem_id": "FATE-X_28",
+      "file": "proofs/FATE-X_28.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "812cdf6b52c9485e165ee4946f091b1eae24413d0add7e06ea646939c74be89b",
+      "loc": 796,
+      "checked_theorems": [
+        "infinite_conj_of_ne_1_absoluteGaloisGroup:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "infinite_conj_of_ne_1_absoluteGaloisGroup": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::29",
+      "problem_id": "FATE-X_29",
+      "file": "proofs/FATE-X_29.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "3ada3f48883ae02bdc0098be92ee0d3957519685b364ad00e7365c4b0aa29163",
+      "loc": 207,
+      "checked_theorems": [
+        "isClosed_zpowers_iff_isOfFinOrder:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "isClosed_zpowers_iff_isOfFinOrder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::3",
+      "problem_id": "FATE-X_3",
+      "file": "proofs/FATE-X_3.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "d8d57a3ff079d9ab40ac204643df4ec9a3bd930737e470cca6f34b3bcda51f22",
+      "loc": 186,
+      "checked_theorems": [
+        "exists_leftCoset_rightCoset_representative:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "exists_leftCoset_rightCoset_representative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::30",
+      "problem_id": "FATE-X_30",
+      "file": "proofs/FATE-X_30.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "b52a6e152c1d18507a9a4d17fcb93800dcb53d90b3354936190cacbbed2b3ef9",
+      "loc": 79,
+      "checked_theorems": [
+        "integrallyClosedIn_of_complement_multiplicatively_closed:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "integrallyClosedIn_of_complement_multiplicatively_closed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::31",
+      "problem_id": "FATE-X_31",
+      "file": "proofs/FATE-X_31.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "7672e280b8d238b0a2a21590cad12645f4caf9a32888c6aba9f2d446eea1b9ab",
+      "loc": 664,
+      "checked_theorems": [
+        "UFD_of_ge_5:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "UFD_of_ge_5": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::32",
+      "problem_id": "FATE-X_32",
+      "file": "proofs/FATE-X_32.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "a86719f4b27ef1a130286489b7a85bbd52bc8a91bba421b5e344c4767c6b7741",
+      "loc": 360,
+      "checked_theorems": [
+        "UFD_of_adicCompletion_UFD:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "UFD_of_adicCompletion_UFD": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::33",
+      "problem_id": "FATE-X_33",
+      "file": "proofs/FATE-X_33.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "8f42cce17145e374585da32c9f2ea53fe86c42f73a3e8f50f5d2c71ac766812d",
+      "loc": 409,
+      "checked_theorems": [
+        "isNoetherianRing_of_fg_of_isNoetherianRing:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "isNoetherianRing_of_fg_of_isNoetherianRing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::34",
+      "problem_id": "FATE-X_34",
+      "file": "proofs/FATE-X_34.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "065645320400a4efc721a343421e18bb9b924210e8f660c208b77d27a70299f4",
+      "loc": 166,
+      "checked_theorems": [
+        "powerSeries_not_integrallyClosed_of_two_lt_ringKrullDim:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "powerSeries_not_integrallyClosed_of_two_lt_ringKrullDim": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::35",
+      "problem_id": "FATE-X_35",
+      "file": "proofs/FATE-X_35.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "6f910e48f32a8f2a118cfa5ffbe8fae10e6fdc2e54ea1ce5b6a82388589efe23",
+      "loc": 192,
+      "checked_theorems": [
+        "noetherian_of_prime_ideals_fg:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "noetherian_of_prime_ideals_fg": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::36",
+      "problem_id": "FATE-X_36",
+      "file": "proofs/FATE-X_36.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "7658f424c9403c98ff98318a0de9e393657340f6d8d76b89ff525c6e09f99cfe",
+      "loc": 340,
+      "checked_theorems": [
+        "associatedPrimes_hom_eq_support_inter_associatedPrimes:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "associatedPrimes_hom_eq_support_inter_associatedPrimes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::37",
+      "problem_id": "FATE-X_37",
+      "file": "proofs/FATE-X_37.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "c7601854ce5ad9a1f284075b42c16315672a21fb1cfe4ad9289eba93064a3cd9",
+      "loc": 1944,
+      "checked_theorems": [
+        "ufd_quotDetSubOne:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "ufd_quotDetSubOne": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::38",
+      "problem_id": "FATE-X_38",
+      "file": "proofs/FATE-X_38.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "b06a0ee4d7397b75d7fd201fbe95f5e06924a22e0b7da3071c874898411092e6",
+      "loc": 180,
+      "checked_theorems": [
+        "free_dualNumber_and_rank_eq_2:exact_expr"
+      ],
+      "checked_orig_decls": 2,
+      "axioms": {
+        "free_dualNumber_and_rank_eq_2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::39",
+      "problem_id": "FATE-X_39",
+      "file": "proofs/FATE-X_39.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "e8e68724dadf47758a963235cdf063c3f1968c5777153a0ee4c03389535bbc7d",
+      "loc": 93,
+      "checked_theorems": [
+        "finite_primes_lies_over_of_finite_extension:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "finite_primes_lies_over_of_finite_extension": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::4",
+      "problem_id": "FATE-X_4",
+      "file": "proofs/FATE-X_4.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "8c41ae929002750c437aea891b57329f9e9d2b66e78d0384c1c8b756cb3d8422",
+      "loc": 357,
+      "checked_theorems": [
+        "add_one_eq_two_pow_of_sylow_subgroup_not_normal:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "add_one_eq_two_pow_of_sylow_subgroup_not_normal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::40",
+      "problem_id": "FATE-X_40",
+      "file": "proofs/FATE-X_40.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "9763f64cf464af41b58feeb00a41f35963e7becdc9242f4cffe0cc85afdea4d1",
+      "loc": 166,
+      "checked_theorems": [
+        "free_of_rank_iff:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "free_of_rank_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::41",
+      "problem_id": "FATE-X_41",
+      "file": "proofs/FATE-X_41.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "a28ea00fbfaec505d572785c5d472f10316aedd8f74b129d6616c1344b1f37ff",
+      "loc": 849,
+      "checked_theorems": [
+        "isNoetherianRing_and_krullDim_eq_top:exact_expr"
+      ],
+      "checked_orig_decls": 3,
+      "axioms": {
+        "isNoetherianRing_and_krullDim_eq_top": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::42",
+      "problem_id": "FATE-X_42",
+      "file": "proofs/FATE-X_42.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "aabd45ed7fda6c7ef1a74caccba34f02ee4803d8ef05d9dcc5b8acb5ba60923c",
+      "loc": 878,
+      "checked_theorems": [
+        "nonEmpty_ringEquiv_of_sub_in_cube:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "nonEmpty_ringEquiv_of_sub_in_cube": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 4,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::43",
+      "problem_id": "FATE-X_43",
+      "file": "proofs/FATE-X_43.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "32781d8a082621f125e715e36d9970550cb4bb6d294fe085c04b55d29d418f84",
+      "loc": 2703,
+      "checked_theorems": [
+        "IsRegularLocalRing.toIsNoetherian:exact_expr",
+        "IsRegularLocalRing.frobenius_flat:exact_expr",
+        "IsRegularLocalRing.reg:exact_expr",
+        "IsRegularLocalRing.toIsLocalRing:exact_expr"
+      ],
+      "checked_orig_decls": 3,
+      "axioms": {
+        "IsRegularLocalRing.frobenius_flat": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::44",
+      "problem_id": "FATE-X_44",
+      "file": "proofs/FATE-X_44.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "3ef6a930252398a19c9a015b3199c504efaeec1eec241a339620a5addf3d30eb",
+      "loc": 1104,
+      "checked_theorems": [
+        "quot_x2_sub_y2_y2_sub_z2_xy_yz_zx_not_global_complete_intersection:exact_expr",
+        "IsGlobalCompleteIntersection.toFiniteType:exact_expr",
+        "IsGlobalCompleteIntersection.isGlobalCompleteIntersection:exact_expr"
+      ],
+      "checked_orig_decls": 3,
+      "axioms": {
+        "quot_x2_sub_y2_y2_sub_z2_xy_yz_zx_not_global_complete_intersection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::45",
+      "problem_id": "FATE-X_45",
+      "file": "proofs/FATE-X_45.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "15bf949e9d8a6ed0f787433643121258d90a78c35cafe45f94119d8dd655184d",
+      "loc": 118,
+      "checked_theorems": [
+        "free_of_free_resolution:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "free_of_free_resolution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::46",
+      "problem_id": "FATE-X_46",
+      "file": "proofs/FATE-X_46.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "6a822ea3af3bcf8b420295f1611a16bf166c188eda9de63f6f7a3ec7779e0198",
+      "loc": 47,
+      "checked_theorems": [
+        "module_flat_iff:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "module_flat_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::47",
+      "problem_id": "FATE-X_47",
+      "file": "proofs/FATE-X_47.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "01ad4ff769b419468d3c4b5cb4fabe7d728cdbd8285b885edd091508458d33c3",
+      "loc": 990,
+      "checked_theorems": [
+        "isEmpty_isomorphism_UFD_of_quotient:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "isEmpty_isomorphism_UFD_of_quotient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::48",
+      "problem_id": "FATE-X_48",
+      "file": "proofs/FATE-X_48.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "48dc527fe4f295abcb4ad234f8478d1b3c0ecaad40325b006a03eef7a566a63f",
+      "loc": 148,
+      "checked_theorems": [
+        "IsAbsolutelyFlat.out:exact_expr",
+        "isAbsolutelyFlat_iff_principal_ideal_idempotent:exact_expr"
+      ],
+      "checked_orig_decls": 3,
+      "axioms": {
+        "isAbsolutelyFlat_iff_principal_ideal_idempotent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::49",
+      "problem_id": "FATE-X_49",
+      "file": "proofs/FATE-X_49.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "6d7343e9757dcc77cadfdcc2d142d7a04c7d519f11182e2ed4321121822b3c6f",
+      "loc": 130,
+      "checked_theorems": [
+        "principal_ideal_idempotent_iff_fg_ideal_is_direct_summand:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "principal_ideal_idempotent_iff_fg_ideal_is_direct_summand": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::5",
+      "problem_id": "FATE-X_5",
+      "file": "proofs/FATE-X_5.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "2da225d381844700fbf59d52e21c96a4d0789c071260192a7345ff17037bfadc",
+      "loc": 141,
+      "checked_theorems": [
+        "maximal_abelian_normal_subgroup_of_p_group_is_maximal_abelian_subgroup:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "maximal_abelian_normal_subgroup_of_p_group_is_maximal_abelian_subgroup": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::50",
+      "problem_id": "FATE-X_50",
+      "file": "proofs/FATE-X_50.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "78298c80eeb3b838880932b0850fa37266a87c2aafecd08977e46a9c3ae30f26",
+      "loc": 541,
+      "checked_theorems": [
+        "isNoetherianRing_of_isLocalRing_of_field_inj_of_adicComplete_of_maximalIdeal_finite:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "isNoetherianRing_of_isLocalRing_of_field_inj_of_adicComplete_of_maximalIdeal_finite": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::51",
+      "problem_id": "FATE-X_51",
+      "file": "proofs/FATE-X_51.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "8e2dbc529ea08b7f5003f8c64e9d804f04bc10e217c602996e69a082decb086c",
+      "loc": 88,
+      "checked_theorems": [
+        "adicCompletion_faithfullyFlat_iff:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "adicCompletion_faithfullyFlat_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::52",
+      "problem_id": "FATE-X_52",
+      "file": "proofs/FATE-X_52.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "2f51b031a1b48cd0b7ac989cecafdb4b7cd66d6e2a44f84ae1fed1958bc8fb2d",
+      "loc": 103,
+      "checked_theorems": [
+        "generate_unit_ideal_of_quotient:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "generate_unit_ideal_of_quotient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::53",
+      "problem_id": "FATE-X_53",
+      "file": "proofs/FATE-X_53.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "57a977f22a8dc8eb37a4ea536f1a8c93472f575cb57b8ac57f021ed6f4b9e8db",
+      "loc": 603,
+      "checked_theorems": [
+        "isGorensteinRing_quot_x2_sub_y2_y2_sub_z2_xy_yz_zx:exact_expr",
+        "IsGorensteinRing.toIsNoetherian:exact_expr",
+        "instHasExtModuleCat_benchMod_fate_x_FATE_X_53:exact_expr",
+        "IsGorensteinLocalRing.toIsLocalRing:exact_expr",
+        "IsGorensteinLocalRing.toIsNoetherian:exact_expr",
+        "IsGorensteinLocalRing.injDim_le_infity:exact_expr",
+        "IsGorensteinRing.localization_maximal_isGorensteinLocalRing:exact_expr"
+      ],
+      "checked_orig_decls": 6,
+      "axioms": {
+        "isGorensteinRing_quot_x2_sub_y2_y2_sub_z2_xy_yz_zx": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::54",
+      "problem_id": "FATE-X_54",
+      "file": "proofs/FATE-X_54.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "654bc2b6f7135320545c8d998f2305381b1b7a4ad12930b14b4898709e69b5cc",
+      "loc": 56,
+      "checked_theorems": [
+        "not_zero_divisor_of_hausdorff_of_der_eq_one:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "not_zero_divisor_of_hausdorff_of_der_eq_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::55",
+      "problem_id": "FATE-X_55",
+      "file": "proofs/FATE-X_55.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "5f0f48f086bcb6af5944dbf1cf2552e4b540b90d52e99fbcdf85729bebb88789",
+      "loc": 204,
+      "checked_theorems": [
+        "stablyFree_iff_free_of_not_fg:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "stablyFree_iff_free_of_not_fg": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::56",
+      "problem_id": "FATE-X_56",
+      "file": "proofs/FATE-X_56.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "d7a531b2398a9a0894af09a1cf447451596e916b5548a427abc34a7be567d474",
+      "loc": 2014,
+      "checked_theorems": [
+        "projective_of_faithfullyFlat_base_change:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "projective_of_faithfullyFlat_base_change": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::57",
+      "problem_id": "FATE-X_57",
+      "file": "proofs/FATE-X_57.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "7e695c3bc6c4c2f05282495ee361310ec78a4a996228a8cfc220ca13bbca75e9",
+      "loc": 252,
+      "checked_theorems": [
+        "completely_integrally_closed_polynomial_ring:exact_expr",
+        "IsAlmostIntegral.proof_1:exact_expr"
+      ],
+      "checked_orig_decls": 2,
+      "axioms": {
+        "completely_integrally_closed_polynomial_ring": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::58",
+      "problem_id": "FATE-X_58",
+      "file": "proofs/FATE-X_58.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "8149e4cfdceefc13d0d394e94a0de64241596fe031fd9286b4b495c50b59957a",
+      "loc": 179,
+      "checked_theorems": [
+        "flat_of_flat_over_quotient:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "flat_of_flat_over_quotient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::59",
+      "problem_id": "FATE-X_59",
+      "file": "proofs/FATE-X_59.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "0ad057c3e6f24654a596d110e5bd43b9e62be8d9a12f9a15eebbd7ad7f53a972",
+      "loc": 326,
+      "checked_theorems": [
+        "exists_unique_valuation_eq:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "exists_unique_valuation_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::6",
+      "problem_id": "FATE-X_6",
+      "file": "proofs/FATE-X_6.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "4414d83bb3cdb3f033af74e1ebeb4beb7e81c190485845ca7f635fe10153cbe5",
+      "loc": 239,
+      "checked_theorems": [
+        "not_isSimpleGroup_of_card_eq_396:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "not_isSimpleGroup_of_card_eq_396": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::61",
+      "problem_id": "FATE-X_61",
+      "file": "proofs/FATE-X_61.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "6b8c3a4139bd46618177f69cc9f0abcbf480af06c19b3d08bec67bc19ac0db54",
+      "loc": 442,
+      "checked_theorems": [
+        "formallySmooth_of_formallySmooth_quotient:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "formallySmooth_of_formallySmooth_quotient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::62",
+      "problem_id": "FATE-X_62",
+      "file": "proofs/FATE-X_62.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "0db60e98a0135248a58afd6f09ac6d739ba7d8e2a3cdcd71d4476b127313af2d",
+      "loc": 1000,
+      "checked_theorems": [
+        "adicCompletion_equiv_of_smooth:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "adicCompletion_equiv_of_smooth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::63",
+      "problem_id": "FATE-X_63",
+      "file": "proofs/FATE-X_63.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "d48141ae73f3718a21b7b3f71e9d03faad1bc9cd366560a73598412ffcc2fca8",
+      "loc": 365,
+      "checked_theorems": [
+        "UniversalProperty.liftOfSqZeroIdeal.proof_1:exact_expr",
+        "surjection_of_formally_unramified:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "surjection_of_formally_unramified": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::64",
+      "problem_id": "FATE-X_64",
+      "file": "proofs/FATE-X_64.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "557f7ecb0b2ed93d23a22216f7c333d92f50da941b2fa1c6019ce0e24af597dd",
+      "loc": 541,
+      "checked_theorems": [
+        "IsCohenMacaulayLocalRing.depth_eq_dim:exact_expr",
+        "IsCohenMacaulayLocalRing.toIsLocalRing:exact_expr",
+        "homogeneous_coordinate_ring_not_isCohenMacaulayRing:exact_expr",
+        "instHasExtModuleCat_benchMod_fate_x_FATE_X_64:exact_expr",
+        "IsCohenMacaulayRing.CM_localize:exact_expr"
+      ],
+      "checked_orig_decls": 9,
+      "axioms": {
+        "homogeneous_coordinate_ring_not_isCohenMacaulayRing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::65",
+      "problem_id": "FATE-X_65",
+      "file": "proofs/FATE-X_65.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "4267219b5512c4812bd1b6149cd721e8f7e8318cc429dc794318978dc65c6541",
+      "loc": 2540,
+      "checked_theorems": [
+        "IsGorensteinRing.toIsNoetherian:exact_expr",
+        "instHasExtModuleCat_benchMod_fate_x_FATE_X_65:exact_expr",
+        "IsGorensteinLocalRing.toIsLocalRing:exact_expr",
+        "Polynomial.isGorensteinRing:exact_expr",
+        "IsGorensteinLocalRing.toIsNoetherian:exact_expr",
+        "IsGorensteinLocalRing.injDim_le_infity:exact_expr",
+        "IsGorensteinRing.localization_maximal_isGorensteinLocalRing:exact_expr"
+      ],
+      "checked_orig_decls": 6,
+      "axioms": {
+        "Polynomial.isGorensteinRing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::66",
+      "problem_id": "FATE-X_66",
+      "file": "proofs/FATE-X_66.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "65529cb4bb9897cef6d54f456f29309d1932c268f9098469ca798294d4acee70",
+      "loc": 591,
+      "checked_theorems": [
+        "exists_eq_ofList_and_isRegular_of_perm:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "exists_eq_ofList_and_isRegular_of_perm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::67",
+      "problem_id": "FATE-X_67",
+      "file": "proofs/FATE-X_67.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "f5c74b164a44339276259f1b00321b841abc86544c12a7e1d421c045a17664d2",
+      "loc": 231,
+      "checked_theorems": [
+        "isEmpty_mvPowerSeries_tensor_mvPowerSeries_algEquiv:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "isEmpty_mvPowerSeries_tensor_mvPowerSeries_algEquiv": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::68",
+      "problem_id": "FATE-X_68",
+      "file": "proofs/FATE-X_68.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "7cf627bf3fda0ebac8dd30f21d50c07b7d2250c593bd9dd62fccc53e037cf461",
+      "loc": 588,
+      "checked_theorems": [
+        "localization_jacobson_of_one_lt_ringKrullDim:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "localization_jacobson_of_one_lt_ringKrullDim": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::69",
+      "problem_id": "FATE-X_69",
+      "file": "proofs/FATE-X_69.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "33c1486f371165c1f71de877261a44acd33b9b6e32ed2bd123a6c924b81bdbe7",
+      "loc": 904,
+      "checked_theorems": [
+        "IsRegularLocalRing.toIsNoetherian:exact_expr",
+        "IsRegularLocalRing.regularAtPrime:exact_expr",
+        "IsRegularLocalRing.reg:exact_expr",
+        "IsRegularLocalRing.toIsLocalRing:exact_expr"
+      ],
+      "checked_orig_decls": 3,
+      "axioms": {
+        "IsRegularLocalRing.regularAtPrime": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::7",
+      "problem_id": "FATE-X_7",
+      "file": "proofs/FATE-X_7.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "9f753a2a23428af31ddad410ee25ff1677d97603d6f3709a14a41e46538c33ae",
+      "loc": 387,
+      "checked_theorems": [
+        "not_isSimpleGroup_of_card_eq_1785:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "not_isSimpleGroup_of_card_eq_1785": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::70",
+      "problem_id": "FATE-X_70",
+      "file": "proofs/FATE-X_70.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "075f5efefe3bfbdf73b09d22a6571b4162fc7093e986ae606b153eaef81214ef",
+      "loc": 30,
+      "checked_theorems": [
+        "exists_minimalPrime_map_zero:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "exists_minimalPrime_map_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::71",
+      "problem_id": "FATE-X_71",
+      "file": "proofs/FATE-X_71.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "652d433a6779d7e2270ba06e78f5954f3bbdb19022953a7605a25d92a1ff38f1",
+      "loc": 2213,
+      "checked_theorems": [
+        "IsCohenMacaulayLocalRing.depth_eq_dim:exact_expr",
+        "IsCohenMacaulayLocalRing.toIsLocalRing:exact_expr",
+        "fixedPoints_isCohenMacaulayRing:exact_expr",
+        "IsCohenMacaulayRing.CM_localize:exact_expr",
+        "instHasExtModuleCat_benchMod_fate_x_FATE_X_71:exact_expr"
+      ],
+      "checked_orig_decls": 11,
+      "axioms": {
+        "fixedPoints_isCohenMacaulayRing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::72",
+      "problem_id": "FATE-X_72",
+      "file": "proofs/FATE-X_72.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "49f13aa800d97dadcceeec47f30a4be6ca0eb8d9e03c37b200ee498d3e13d2da",
+      "loc": 3409,
+      "checked_theorems": [
+        "isCohenMacaulay_extendScalars_over_mvPolynomial_of_isCohenMacaulay:exact_expr",
+        "instHasExtModuleCat_benchMod_fate_x_FATE_X_72:exact_expr",
+        "ModuleCat.IsCohenMacaulay.depth_eq_dim:exact_expr",
+        "Module.IsCohenMacaulay.depth_eq_dim:exact_expr"
+      ],
+      "checked_orig_decls": 10,
+      "axioms": {
+        "isCohenMacaulay_extendScalars_over_mvPolynomial_of_isCohenMacaulay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::73",
+      "problem_id": "FATE-X_73",
+      "file": "proofs/FATE-X_73.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "e4ffc50f063bd6c5b9571924dcee6853f48e83e02b3df0f5f08dc1fe504d62d1",
+      "loc": 3992,
+      "checked_theorems": [
+        "IsCohenMacaulayLocalRing.depth_eq_dim:exact_expr",
+        "IsCohenMacaulayLocalRing.toIsLocalRing:exact_expr",
+        "mvPolynomial_quotient_isCohenMacaulayRing_iff:exact_expr",
+        "instHasExtModuleCat_benchMod_fate_x_FATE_X_73:exact_expr",
+        "IsCohenMacaulayRing.CM_localize:exact_expr"
+      ],
+      "checked_orig_decls": 9,
+      "axioms": {
+        "mvPolynomial_quotient_isCohenMacaulayRing_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::76",
+      "problem_id": "FATE-X_76",
+      "file": "proofs/FATE-X_76.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "76dfb566402db4eae955dc33d1979b113bfb053f3d0f6b637f2e7e39f37af2a0",
+      "loc": 800,
+      "checked_theorems": [
+        "IsCatenary.of_noetherian_ufd_of_dim_le_three:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "IsCatenary.of_noetherian_ufd_of_dim_le_three": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::78",
+      "problem_id": "FATE-X_78",
+      "file": "proofs/FATE-X_78.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "1d088971b346c73d218094a3f8d71b0d86a7059ee63ab5623c9b905281f676e7",
+      "loc": 8551,
+      "checked_theorems": [
+        "IsCohenMacaulayLocalRing.depth_eq_dim:exact_expr",
+        "IsCohenMacaulayLocalRing.toIsLocalRing:exact_expr",
+        "IsRegularLocalRing.toIsNoetherian:exact_expr",
+        "IsGorensteinRing.toIsNoetherian:exact_expr",
+        "IsCohenMacaulayLocalRing.isGorensteinRing_of_ufd:exact_expr",
+        "instHasExtModuleCat_benchMod_fate_x_FATE_X_78:exact_expr",
+        "IsGorensteinLocalRing.toIsLocalRing:exact_expr",
+        "IsGorensteinLocalRing.injDim_le_infity:exact_expr",
+        "IsGorensteinLocalRing.toIsNoetherian:exact_expr",
+        "IsCohenMacaulayRing.CM_localize:exact_expr",
+        "IsRegularLocalRing.reg:exact_expr",
+        "IsRegularLocalRing.toIsLocalRing:exact_expr",
+        "IsGorensteinRing.localization_maximal_isGorensteinLocalRing:exact_expr"
+      ],
+      "checked_orig_decls": 18,
+      "axioms": {
+        "IsCohenMacaulayLocalRing.isGorensteinRing_of_ufd": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::79",
+      "problem_id": "FATE-X_79",
+      "file": "proofs/FATE-X_79.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "9afa0ed8b9a976d51e4e355cede91f6f0c3e22b8d06927244393531c2ce697c3",
+      "loc": 8886,
+      "checked_theorems": [
+        "IsRegularLocalRing.toIsNoetherian:exact_expr",
+        "IsLocalCompleteIntersectionRing.toIsLocalRing:exact_expr",
+        "IsLocalCompleteIntersectionRing.out:exact_expr",
+        "IsGorensteinRing.toIsNoetherian:exact_expr",
+        "instHasExtModuleCat_benchMod_fate_x_FATE_X_79:exact_expr",
+        "IsGorensteinLocalRing.toIsLocalRing:exact_expr",
+        "IsLocalRing.not_isCompleteIntersection.height_not_zero_and_not_one:exact_expr",
+        "IsGorensteinLocalRing.toIsNoetherian:exact_expr",
+        "IsGorensteinLocalRing.injDim_le_infity:exact_expr",
+        "IsRegularLocalRing.reg:exact_expr",
+        "IsGorensteinRing.localization_maximal_isGorensteinLocalRing:exact_expr",
+        "IsRegularLocalRing.toIsLocalRing:exact_expr",
+        "IsLocalCompleteIntersectionRing.toIsNoetherian:exact_expr"
+      ],
+      "checked_orig_decls": 12,
+      "axioms": {
+        "IsLocalRing.not_isCompleteIntersection.height_not_zero_and_not_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::8",
+      "problem_id": "FATE-X_8",
+      "file": "proofs/FATE-X_8.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "afdff4190b1255f54c081402e4230dedb8bed95b8d0ab42e3fc0b787ee3ed800",
+      "loc": 198,
+      "checked_theorems": [
+        "quaternionAlgebra_isomorphic_to_matrix_ring_or_quaternion_ring:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "quaternionAlgebra_isomorphic_to_matrix_ring_or_quaternion_ring": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::80",
+      "problem_id": "FATE-X_80",
+      "file": "proofs/FATE-X_80.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "9c11529282413e66e5c981b1ccd016fb4ed24f360446714c3cec1f4768673c1a",
+      "loc": 1843,
+      "checked_theorems": [
+        "IsCohenMacaulayLocalRing.depth_eq_dim:exact_expr",
+        "IsCohenMacaulayLocalRing.toIsLocalRing:exact_expr",
+        "instHasExtModuleCat_benchMod_fate_x_FATE_X_80:exact_expr",
+        "isCohenMacaulayRing_of_dimension_three:exact_expr",
+        "IsCohenMacaulayRing.CM_localize:exact_expr"
+      ],
+      "checked_orig_decls": 10,
+      "axioms": {
+        "isCohenMacaulayRing_of_dimension_three": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::81",
+      "problem_id": "FATE-X_81",
+      "file": "proofs/FATE-X_81.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "ada723237bd5841f277a12e24a0a2ec78e19d6d5e632335d68a089d6d9cf1dce",
+      "loc": 1610,
+      "checked_theorems": [
+        "generated_by_regular_sequence_iff:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "generated_by_regular_sequence_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::83",
+      "problem_id": "FATE-X_83",
+      "file": "proofs/FATE-X_83.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "cc89fb44556c47e880d6c42da57e6c6620b8bdf721bfd7d56b9b3508faef283d",
+      "loc": 788,
+      "checked_theorems": [
+        "IsRegularLocalRing.toIsNoetherian:exact_expr",
+        "IsRegularLocalRing.flat_local_of_regular:exact_expr",
+        "IsRegularLocalRing.reg:exact_expr",
+        "IsRegularLocalRing.toIsLocalRing:exact_expr"
+      ],
+      "checked_orig_decls": 3,
+      "axioms": {
+        "IsRegularLocalRing.flat_local_of_regular": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::84",
+      "problem_id": "FATE-X_84",
+      "file": "proofs/FATE-X_84.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "3b5b8edbd99b4a1ca3e9cd308727cee07e916231789158be3487da4dfbf9c5c0",
+      "loc": 97,
+      "checked_theorems": [
+        "exists_directSum_free_free_of_projective:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "exists_directSum_free_free_of_projective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::85",
+      "problem_id": "FATE-X_85",
+      "file": "proofs/FATE-X_85.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "f0db261f5039063129f4ae8fb8bb0cb3c9feee123245dc11c7114111652e565d",
+      "loc": 1763,
+      "checked_theorems": [
+        "EuclideanNormNat.remainder_lt:exact_expr",
+        "EuclideanNormNat.mul_left_not_lt:exact_expr",
+        "exist_euclideanDomain_not_norm_nat:exact_expr",
+        "EuclideanNormNat.quotient_zero:exact_expr",
+        "EuclideanNormNat.toNontrivial:exact_expr",
+        "EuclideanNormNat.quotient_mul_add_remainder_eq:exact_expr"
+      ],
+      "checked_orig_decls": 6,
+      "axioms": {
+        "exist_euclideanDomain_not_norm_nat": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::87",
+      "problem_id": "FATE-X_87",
+      "file": "proofs/FATE-X_87.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "058012b479dab436f5e1d2cb8140d6988ff564f8169f4d119187cc028ddb22f9",
+      "loc": 2718,
+      "checked_theorems": [
+        "exists_polynomial_ringEquiv_isEmpty_ringEquiv:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "exists_polynomial_ringEquiv_isEmpty_ringEquiv": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::88",
+      "problem_id": "FATE-X_88",
+      "file": "proofs/FATE-X_88.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "24e16c799be845041e6a7eb1d015d59b75a375bba732072908089b1cdf57554d",
+      "loc": 661,
+      "checked_theorems": [
+        "R.proof_1:exact_expr",
+        "quotient_not_UFD:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "quotient_not_UFD": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::89",
+      "problem_id": "FATE-X_89",
+      "file": "proofs/FATE-X_89.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "66a7372275e5ca8b6e52d901591f596bc4303c71631a65e6a9b54c6d39ddb378",
+      "loc": 409,
+      "checked_theorems": [
+        "not_isSimpleGroup_of_card_eq_336:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "not_isSimpleGroup_of_card_eq_336": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::9",
+      "problem_id": "FATE-X_9",
+      "file": "proofs/FATE-X_9.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "aa800c4b6e21bbf0d720f4fdb8a4771679a6ec288046b9dc9db24da3a99b1cf6",
+      "loc": 124,
+      "checked_theorems": [
+        "sylow_subgroup_not_normal_of_maximal_intersection:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "sylow_subgroup_not_normal_of_maximal_intersection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::90",
+      "problem_id": "FATE-X_90",
+      "file": "proofs/FATE-X_90.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "798b31228fb17bb5f7cfb962ada21ba46cd9e8fcd65b1f2b5a91e3d611cccfd1",
+      "loc": 3689,
+      "checked_theorems": [
+        "not_finiteType_inf_algebraMap_range:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "not_finiteType_inf_algebraMap_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::91",
+      "problem_id": "FATE-X_91",
+      "file": "proofs/FATE-X_91.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "cc8e64e22b70a056b7a65f9d8de6df518c64e673514974222d2baf48d6f5ceb0",
+      "loc": 1594,
+      "checked_theorems": [
+        "pic_three_lines:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "pic_three_lines": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 2,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::92",
+      "problem_id": "FATE-X_92",
+      "file": "proofs/FATE-X_92.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "a1163a02f6f3998ca09a4cc97c9f0d22564050a34deb2c09c4855446b1be8b56",
+      "loc": 3068,
+      "checked_theorems": [
+        "dimension_sequences_of_one_dimensional_rings:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "dimension_sequences_of_one_dimensional_rings": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 2,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::93",
+      "problem_id": "FATE-X_93",
+      "file": "proofs/FATE-X_93.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "e6098f4db5ee2a435bcc01b56597c83648a3d573e61a32a6ffa2e9c318760fb6",
+      "loc": 1045,
+      "checked_theorems": [
+        "exists_integral_finiteType_not_finiteDimensional:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "exists_integral_finiteType_not_finiteDimensional": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::94",
+      "problem_id": "FATE-X_94",
+      "file": "proofs/FATE-X_94.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "61cd2a1c87168d5d7fd2bd2f7c6c25a970c5c02f91e8f821528703f9b589f25b",
+      "loc": 3315,
+      "checked_theorems": [
+        "zeroSet_finite_or_contain_arithmetic_progression:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "zeroSet_finite_or_contain_arithmetic_progression": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::95",
+      "problem_id": "FATE-X_95",
+      "file": "proofs/FATE-X_95.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "a947df7e7bf19f772e8d81e676ffc236fec19cde476b807612eee270b07ddfff",
+      "loc": 1303,
+      "checked_theorems": [
+        "p_map_ne_p:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "p_map_ne_p": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::96",
+      "problem_id": "FATE-X_96",
+      "file": "proofs/FATE-X_96.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "b14c0c599cdd30b1545c13157c2275cf089b7e50e7de8c2fe93cf355f179153a",
+      "loc": 8033,
+      "checked_theorems": [
+        "ratFunc_square_is_poly_of_orbit_contain_infinite_integer:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "ratFunc_square_is_poly_of_orbit_contain_infinite_integer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::97",
+      "problem_id": "FATE-X_97",
+      "file": "proofs/FATE-X_97.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "abf70b7312ddadfc912fd3666925f3fc516cd057d960fdac329c350c74beee5e",
+      "loc": 2305,
+      "checked_theorems": [
+        "exists_point_not_in_zero_set:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "exists_point_not_in_zero_set": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::98",
+      "problem_id": "FATE-X_98",
+      "file": "proofs/FATE-X_98.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "24072d4d7e0efa0a2e31788adc842d2a7b09e1ee12a27ca22a17bbed7cb89d28",
+      "loc": 2556,
+      "checked_theorems": [
+        "exists_maximal_ideal_not_in_finite_order:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "exists_maximal_ideal_not_in_finite_order": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 2,
+      "bad_set_options": []
+    },
+    {
+      "uid": "fate-x::99",
+      "problem_id": "FATE-X_99",
+      "file": "proofs/FATE-X_99.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "9a72958ff40fbea0cf2c2252ebc749c15619be6fd2a2e5587618159b22a1a9d8",
+      "loc": 11438,
+      "checked_theorems": [
+        "equiv_of_aut_equiv:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "equiv_of_aut_equiv": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    }
+  ],
+  "bug_disproofs": [
+    {
+      "uid": "fate-x::13",
+      "file": "bug_disproofs/fate_x_13_disproof.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "211c1c77c4c5ef97e0aae85c112bb11d081cbcfa604703a9ad08d8db0bdeb649",
+      "axioms": {
+        "fate_x_13_is_false": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "reason": "Quantifies over noncommutative [Ring R] with ¬ IsField R; Mathlib IsField requires mul_comm, so Quaternion ℝ satisfies all hypotheses (only non-unit is 0) yet 2^2 ≠ 2"
+    },
+    {
+      "uid": "fate-x::23",
+      "file": "bug_disproofs/fate_x_23_disproof.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "7a82814aee3b0fe08943dc23ecb4974cd4a61f5b51cfea82128515c3f2424106",
+      "axioms": {
+        "not_ratio_tendsto_one_of_irreducible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "reason": "Omits non-constant hypothesis (0 < f.natDegree); constant polynomial C (2 : ℤ) is irreducible with empty rootSet mod every prime p, giving limit 0 != 1"
+    },
+    {
+      "uid": "fate-x::60",
+      "file": "bug_disproofs/fate_x_60_disproof.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "74b58f527ab33d7ad3aedcd4f723bc4413a74e3953d5fa186c7f144e2822d29a",
+      "axioms": {
+        "fate_x_60_is_false": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "reason": "Used associatedPrimes R I instead of R/I, ringKrullDim (R/p) instead of height, and omitted I != ⊥; refuted at R = ℚ, I = ⊥"
+    },
+    {
+      "uid": "fate-x::74",
+      "file": "bug_disproofs/fate_x_74_disproof.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "fb090c55058c43add72ba1a95ccbdf87920ac0e3f2fe0ae6b2029e6e0e29a28e",
+      "axioms": {
+        "not_gorensteinAtRegularSequence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "reason": "Quotient R / (I : y) of regular local ring R modulo colon ideal of a regular sequence need not be Gorenstein; Counterexample: R = Q[x,y,z,w]_{(x,y,z,w)}, rs = [x^2, y^2], y = xz + yw (verified in v4.19.0)"
+    },
+    {
+      "uid": "fate-x::75",
+      "file": "bug_disproofs/fate_x_75_disproof.lean",
+      "toolchain": "v4.19.0",
+      "sha256": "299a31760ae2e253accf7a6e958b88f94f2d905579abe0a983169f7ee47fc7bd",
+      "axioms": {
+        "not_gradedAlgebra_isCohenMacaulay_iff_homogeneously_localize": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "reason": "HomogeneousLocalization.AtPrime only detects Cohen-Macaulayness of Proj(A), not the cone point A_+; refuted on 𝔽₂[y] ⊕ 𝔽₂·x (x²=xy=0, deg 1), where (A_p)₀ ≅ 𝔽₂ is a field at every prime p yet A_𝔪 has dim≥1 and depth 0"
+    },
+    {
+      "uid": "fate-x::77",
+      "file": "bug_disproofs/fate_x_77_disproof.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "495bf6751d5ec229fc2ae441743b00e1d6e537a0a0f0fea2e8cc0ec9dc0c835f",
+      "axioms": {
+        "FateX77Counterexample.not_infinite_intermediate_primes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "reason": "Omits [IsNoetherianRing R]; non-Noetherian rank-2 valuation domain {f ∈ ℚ[[X]] | f(0) ∈ ℤ_(2)} has only 3 primes total (⊥ < P1 < Q, height 2) yet finitely many intermediate primes"
+    },
+    {
+      "uid": "fate-x::82",
+      "file": "bug_disproofs/fate_x_82_disproof.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "9e98d8f72a77443109cb7d1e063b2d0f9c317b1463b0bf31b623059aedb35217",
+      "axioms": {
+        "subring_iso_mvPowerSeries_over_DVR_false": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "reason": "Omits [IsNoetherianRing A]; square-zero extension Z_2 ⋉ (ℕ → F_2) satisfies all hypotheses (local, complete, dim 1, char 0, char 2 residue, ht(2)=1) yet is non-Noetherian and cannot be Module.Finite over a DVR"
+    },
+    {
+      "uid": "fate-x::86",
+      "file": "bug_disproofs/fate_x_86_disproof.lean",
+      "toolchain": "v4.16.0",
+      "sha256": "0d5a73085434019cb1f01d85905a8016ed673f06dc56c3fedb7ca3db912284be",
+      "axioms": {
+        "dimension_convex_is_FALSE": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "reason": "Swapped MvPolynomial arguments: wrote MvPolynomial A (Fin 2) (polynomials over Fin 2 = ZMod 2 in variables A) instead of MvPolynomial (Fin 2) A; disproved at A = ℚ (dim ≥ 3 + 0 > 2 * 1)"
+    }
+  ]
+}

@@ -1,0 +1,1297 @@
+{
+  "benchmark": "IMO-LeanProofBench (v2)",
+  "upstream": "https://github.com/google-deepmind/superhuman/tree/main/imobench",
+  "total_problems": 60,
+  "proved_count": 60,
+  "formalization_bug_disproof_count": 0,
+  "provable_solve_rate": "100.0%",
+  "toolchains": [
+    "v4.27.0"
+  ],
+  "mathlib_revs": {
+    "v4.27.0": "a3a10db0e9d66acbebf76c5e6a135066525ac900"
+  },
+  "proofs": [
+    {
+      "uid": "imo_lpb::PB-Advanced-001",
+      "problem_id": "PB-Advanced-001",
+      "file": "proofs/PB-Advanced-001.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "5942b95c54d5643fe0e70ff59b2bf8d3126700412ff1da03311ab7b89b24feb1",
+      "loc": 132,
+      "checked_theorems": [
+        "PBAdvanced001:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced001": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-002",
+      "problem_id": "PB-Advanced-002",
+      "file": "proofs/PB-Advanced-002.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "87c3ab573247a5435136b673b13386599eb38a111806e47fac0e07a8e171bf2e",
+      "loc": 498,
+      "checked_theorems": [
+        "PBAdvanced002:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "PBAdvanced002": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-003",
+      "problem_id": "PB-Advanced-003",
+      "file": "proofs/PB-Advanced-003.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "2570ff46c7946752abbd2a2c205705e82e29958f29e571f9325e6669fdd43aa8",
+      "loc": 1392,
+      "checked_theorems": [
+        "PBAdvanced003:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "PBAdvanced003": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-004",
+      "problem_id": "PB-Advanced-004",
+      "file": "proofs/PB-Advanced-004.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "f544bc40bad2f5ca42409c4b7e65ebafae1b40ac2b8862a8ac13afe1fe04fbad",
+      "loc": 538,
+      "checked_theorems": [
+        "PBAdvanced004:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced004": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-005",
+      "problem_id": "PB-Advanced-005",
+      "file": "proofs/PB-Advanced-005.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "68effee67d074e58c5c0c1e1ecec81460fb43002dcbab0515e72a3a32871bfae",
+      "loc": 685,
+      "checked_theorems": [
+        "PBAdvanced005:exact_expr"
+      ],
+      "checked_orig_decls": 2,
+      "axioms": {
+        "PBAdvanced005": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-006",
+      "problem_id": "PB-Advanced-006",
+      "file": "proofs/PB-Advanced-006.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "6f83a38b8488b2b6eed0af7f692567324898c229e12a7ace5b47f546602615ee",
+      "loc": 381,
+      "checked_theorems": [
+        "PBAdvanced006:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced006": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-007",
+      "problem_id": "PB-Advanced-007",
+      "file": "proofs/PB-Advanced-007.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "cda484253296f0a3f52fdd5f12705ed6ad199c00146d36ce042596ff53d32ffd",
+      "loc": 56,
+      "checked_theorems": [
+        "PBAdvanced007:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced007": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-008",
+      "problem_id": "PB-Advanced-008",
+      "file": "proofs/PB-Advanced-008.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "74dd7830d04524f180ade2d53c5f79f8d66ad3c607f11ce5da6a1cf7a4d9557f",
+      "loc": 505,
+      "checked_theorems": [
+        "PBAdvanced008:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced008": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-009",
+      "problem_id": "PB-Advanced-009",
+      "file": "proofs/PB-Advanced-009.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "5e5a22c7b59dc734db7c2ef715d06fbfbbb933c24783a2d6760bb65a3129224a",
+      "loc": 902,
+      "checked_theorems": [
+        "PBAdvanced009:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced009": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-010",
+      "problem_id": "PB-Advanced-010",
+      "file": "proofs/PB-Advanced-010.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "c3910e0225b210f7f54975213c85397581bce88eaa65460ccd8d37c46dd7b4b4",
+      "loc": 816,
+      "checked_theorems": [
+        "PBAdvanced010:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced010": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 8,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-011",
+      "problem_id": "PB-Advanced-011",
+      "file": "proofs/PB-Advanced-011.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "092acbde54faca36f71acc33ed64ebf8c14b868f1edeab81de9420b29ef101ed",
+      "loc": 154,
+      "checked_theorems": [
+        "PBAdvanced011:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced011": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-012",
+      "problem_id": "PB-Advanced-012",
+      "file": "proofs/PB-Advanced-012.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "416e0eaa066f693557d06dfe404d045302cb35ddef3b9669afdb943bf1add461",
+      "loc": 697,
+      "checked_theorems": [
+        "PBAdvanced012:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced012": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-013",
+      "problem_id": "PB-Advanced-013",
+      "file": "proofs/PB-Advanced-013.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "ea176b8105fd02dc35bb1e2ee906d67f4542027481afadb5a5f189fcce848aab",
+      "loc": 129,
+      "checked_theorems": [
+        "PBAdvanced013:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced013": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-014",
+      "problem_id": "PB-Advanced-014",
+      "file": "proofs/PB-Advanced-014.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "4228010dfd1f50bb8652c7932a379821c7316d4eca1622659dfe8622ca1851bd",
+      "loc": 198,
+      "checked_theorems": [
+        "PBAdvanced014:exact_expr"
+      ],
+      "checked_orig_decls": 5,
+      "axioms": {
+        "PBAdvanced014": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 2,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-015",
+      "problem_id": "PB-Advanced-015",
+      "file": "proofs/PB-Advanced-015.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "ff99fc154521afe99310b19afc6d2d920ac1259b1afbad72877734afe8a2c158",
+      "loc": 1416,
+      "checked_theorems": [
+        "PBAdvanced015:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "PBAdvanced015": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-016",
+      "problem_id": "PB-Advanced-016",
+      "file": "proofs/PB-Advanced-016.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "38749827eb1904ae3af1231087788649f6d26a734e25b29a85aa303e2922c89a",
+      "loc": 948,
+      "checked_theorems": [
+        "PBAdvanced016:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced016": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-017",
+      "problem_id": "PB-Advanced-017",
+      "file": "proofs/PB-Advanced-017.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "106eb87b53de6e9e3b5971c97982329464987e32477c2e65c0df7ed3c28be503",
+      "loc": 164,
+      "checked_theorems": [
+        "PBAdvanced017:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced017": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-018",
+      "problem_id": "PB-Advanced-018",
+      "file": "proofs/PB-Advanced-018.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "851e051e86fefc7bd423bac4fcf4333fb8ed4e978aee39e5adb5cec81d470441",
+      "loc": 1880,
+      "checked_theorems": [
+        "Snake.c_len:exact_expr",
+        "Snake.c_nodup:exact_expr",
+        "PBAdvanced018:exact_expr",
+        "Snake.c_adj:exact_expr"
+      ],
+      "checked_orig_decls": 7,
+      "axioms": {
+        "PBAdvanced018": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-019",
+      "problem_id": "PB-Advanced-019",
+      "file": "proofs/PB-Advanced-019.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "11f3246e00c5146febe43fb9d90ce6ebf97881ac36d105e237e1096bc934cbd2",
+      "loc": 133,
+      "checked_theorems": [
+        "PBAdvanced019:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced019": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-020",
+      "problem_id": "PB-Advanced-020",
+      "file": "proofs/PB-Advanced-020.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "817345030c7917a46b2c79ff1aaf6e7020c343d4e70652f9ae0bf26f9c183603",
+      "loc": 204,
+      "checked_theorems": [
+        "PBAdvanced020:exact_expr"
+      ],
+      "checked_orig_decls": 2,
+      "axioms": {
+        "PBAdvanced020": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-021",
+      "problem_id": "PB-Advanced-021",
+      "file": "proofs/PB-Advanced-021.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "903d4746975ae0e794fab1351b864c9f7fb8c395a84713510bc2b2451709f3cf",
+      "loc": 1023,
+      "checked_theorems": [
+        "PBAdvanced021:exact_expr"
+      ],
+      "checked_orig_decls": 4,
+      "axioms": {
+        "PBAdvanced021": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-022",
+      "problem_id": "PB-Advanced-022",
+      "file": "proofs/PB-Advanced-022.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "cfa100f01b72c5e710f2411456a595ef5963f434241eb7910fb268c0552c0d65",
+      "loc": 988,
+      "checked_theorems": [
+        "PBAdvanced022:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "PBAdvanced022": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-023",
+      "problem_id": "PB-Advanced-023",
+      "file": "proofs/PB-Advanced-023.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "cccf4e18955790bff659d8d32f0a514bf7a5600adec38693dda01e99a95fba7b",
+      "loc": 1342,
+      "checked_theorems": [
+        "JamesStrategy.brecOn.eq:exact_expr",
+        "PBAdvanced023:exact_expr"
+      ],
+      "checked_orig_decls": 29,
+      "axioms": {
+        "PBAdvanced023": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 5,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-024",
+      "problem_id": "PB-Advanced-024",
+      "file": "proofs/PB-Advanced-024.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "dc1f12663c1fd334e0f63e5aa16c141740e4d18db2985094c45c306a4d5c9b0f",
+      "loc": 278,
+      "checked_theorems": [
+        "PBAdvanced024:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced024": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-025",
+      "problem_id": "PB-Advanced-025",
+      "file": "proofs/PB-Advanced-025.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "56ce12026560a020aaeb2e1e640c74f1f4af1894ec86e24bf82d2c3b0f522074",
+      "loc": 99,
+      "checked_theorems": [
+        "PBAdvanced025:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced025": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-026",
+      "problem_id": "PB-Advanced-026",
+      "file": "proofs/PB-Advanced-026.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "20805c7d3dbc488dc259f2d42a4eb51037f331a4cfdab08d0d562591315d356b",
+      "loc": 291,
+      "checked_theorems": [
+        "PBAdvanced026:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced026": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-027",
+      "problem_id": "PB-Advanced-027",
+      "file": "proofs/PB-Advanced-027.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "74bb046245d3864d28580258a6e16dac564b2df531d49da900474ebdaffae5cf",
+      "loc": 308,
+      "checked_theorems": [
+        "PBAdvanced027:exact_expr"
+      ],
+      "checked_orig_decls": 12,
+      "axioms": {
+        "PBAdvanced027": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-028",
+      "problem_id": "PB-Advanced-028",
+      "file": "proofs/PB-Advanced-028.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "7287e095881c01828007a6010898198ba78835eea61c7e6d73b336a79e238502",
+      "loc": 530,
+      "checked_theorems": [
+        "PBAdvanced028:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBAdvanced028": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-029",
+      "problem_id": "PB-Advanced-029",
+      "file": "proofs/PB-Advanced-029.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "144e49ea5f26f0de38698b782450e0fa9504ab56c4f7d4b4393b5a43e3d0ff8a",
+      "loc": 333,
+      "checked_theorems": [
+        "PBAdvanced029:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "PBAdvanced029": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Advanced-030",
+      "problem_id": "PB-Advanced-030",
+      "file": "proofs/PB-Advanced-030.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "70785b10a02f69f901cf8ae94938dcd3674dad152d867d62291f9c9300218197",
+      "loc": 271,
+      "checked_theorems": [
+        "PBAdvanced030:exact_expr"
+      ],
+      "checked_orig_decls": 3,
+      "axioms": {
+        "PBAdvanced030": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 2,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-001",
+      "problem_id": "PB-Basic-001",
+      "file": "proofs/PB-Basic-001.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "35882d9e95da3b0ee36c997c22f60d70b2c00077a988ec867a6e64fedca65875",
+      "loc": 82,
+      "checked_theorems": [
+        "PBBasic001:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic001": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-002",
+      "problem_id": "PB-Basic-002",
+      "file": "proofs/PB-Basic-002.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "8a4cbbfca14081c9a8428c2dc9cb8d1332825e2c2d24fa1963917fba8294fa7f",
+      "loc": 51,
+      "checked_theorems": [
+        "PBBasic002:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic002": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-003",
+      "problem_id": "PB-Basic-003",
+      "file": "proofs/PB-Basic-003.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "bd83262045d411d37aa2805d2d3ab04270de04f513c200bd385bd6bb3d82204e",
+      "loc": 108,
+      "checked_theorems": [
+        "PBBasic003:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic003": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-004",
+      "problem_id": "PB-Basic-004",
+      "file": "proofs/PB-Basic-004.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "fb7b8fd438cec12e94546437a9f26680a073921314d56b9d655d9ebc4f81bfb8",
+      "loc": 204,
+      "checked_theorems": [
+        "PBBasic004:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic004": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-005",
+      "problem_id": "PB-Basic-005",
+      "file": "proofs/PB-Basic-005.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "af1324708bcea367ea8974ddad91e6ae1ac540eaefb1dfb21ab0033596497306",
+      "loc": 331,
+      "checked_theorems": [
+        "PBBasic005:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic005": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-006",
+      "problem_id": "PB-Basic-006",
+      "file": "proofs/PB-Basic-006.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "6ef7f516f8ef6b217de596b2d18bdbb54d80f5966eae4b82235fa3664b4b7898",
+      "loc": 388,
+      "checked_theorems": [
+        "PBBasic006:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic006": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-007",
+      "problem_id": "PB-Basic-007",
+      "file": "proofs/PB-Basic-007.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "f9a5741f413c4abba9e7dc6d7849008f6e9c0b1e80236720b52bc3d64f3cdfb5",
+      "loc": 346,
+      "checked_theorems": [
+        "PBBasic007:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic007": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-008",
+      "problem_id": "PB-Basic-008",
+      "file": "proofs/PB-Basic-008.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "c64c4481ccd5b24f1aeab92a3c9676f537d6e8cf7dc9192d2a0ed312ac42ade3",
+      "loc": 61,
+      "checked_theorems": [
+        "PBBasic008:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic008": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-009",
+      "problem_id": "PB-Basic-009",
+      "file": "proofs/PB-Basic-009.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "a433b3b1207d5feabea7d62e7f78923e93bcacc40fdd61acc8ea86c75b2f323b",
+      "loc": 471,
+      "checked_theorems": [
+        "PBBasic009:exact_expr"
+      ],
+      "checked_orig_decls": 3,
+      "axioms": {
+        "PBBasic009": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-010",
+      "problem_id": "PB-Basic-010",
+      "file": "proofs/PB-Basic-010.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "98f78dadf13902d2d927385fb17a4779a53e9cd7d9c6b23188a19213cfbe40a8",
+      "loc": 69,
+      "checked_theorems": [
+        "PBBasic010:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic010": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 3,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-011",
+      "problem_id": "PB-Basic-011",
+      "file": "proofs/PB-Basic-011.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "194de65cd14139967ab65febe52adf0d716427a54c01abb91cdbe5648ae1a559",
+      "loc": 282,
+      "checked_theorems": [
+        "PBBasic011:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "PBBasic011": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-012",
+      "problem_id": "PB-Basic-012",
+      "file": "proofs/PB-Basic-012.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "15a711f889059e3b4fc5e9e5b71a22db3275ee791a32bfd84138421d5a1c6330",
+      "loc": 493,
+      "checked_theorems": [
+        "ProblemPath.up_right:exact_expr",
+        "ProblemPath.start:exact_expr",
+        "ProblemPath.nonempty:exact_expr",
+        "PBBasic012:exact_expr",
+        "ProblemPath.finish:exact_expr",
+        "ProblemPath.pair.cond:exact_expr"
+      ],
+      "checked_orig_decls": 10,
+      "axioms": {
+        "PBBasic012": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 6,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-013",
+      "problem_id": "PB-Basic-013",
+      "file": "proofs/PB-Basic-013.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "38580a25c2a5c224ed3d5eba0b1c2e58d996ae999ccf66c3c7e03aff10e6905c",
+      "loc": 166,
+      "checked_theorems": [
+        "PBBasic013:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic013": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-014",
+      "problem_id": "PB-Basic-014",
+      "file": "proofs/PB-Basic-014.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "470c14ea8105a28751d4142af7981da6c384657eb07f7f1456928506f45600f9",
+      "loc": 181,
+      "checked_theorems": [
+        "PBBasic014:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "PBBasic014": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-015",
+      "problem_id": "PB-Basic-015",
+      "file": "proofs/PB-Basic-015.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "81f527ffc3584f1defabaea51f4f7bf2ecaa2fa25ab4b332a9f756b264f81c0c",
+      "loc": 195,
+      "checked_theorems": [
+        "Cars.IniCond.increasing_length:exact_expr",
+        "Cars.Swap.greater_width:exact_expr",
+        "Cars.Swap.adjacent:exact_expr",
+        "Cars.IniCond.distinct_width:exact_expr",
+        "Cars.IniCond.distinct_length:exact_expr",
+        "PBBasic015:exact_expr",
+        "Cars.Swap.shorter_length:exact_expr"
+      ],
+      "checked_orig_decls": 16,
+      "axioms": {
+        "PBBasic015": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-016",
+      "problem_id": "PB-Basic-016",
+      "file": "proofs/PB-Basic-016.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "5ffd3cd6a079412dcc3099ca7b7feaf0d534ad46ee2efbcec874369a6067c21f",
+      "loc": 172,
+      "checked_theorems": [
+        "Color.ofNat_ctorIdx:exact_expr",
+        "PBBasic016:exact_expr"
+      ],
+      "checked_orig_decls": 14,
+      "axioms": {
+        "PBBasic016": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 2,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-017",
+      "problem_id": "PB-Basic-017",
+      "file": "proofs/PB-Basic-017.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "6ec62633ee958c04dc7d0141966893ad164011d47a131c63dc510c509df3eb71",
+      "loc": 82,
+      "checked_theorems": [
+        "PBBasic017:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic017": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-018",
+      "problem_id": "PB-Basic-018",
+      "file": "proofs/PB-Basic-018.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "897c1f3438ff56e5a186085ecf4d0d5707bb116dafc9603cfe9c7029432f5490",
+      "loc": 63,
+      "checked_theorems": [
+        "PBBasic018:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic018": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-019",
+      "problem_id": "PB-Basic-019",
+      "file": "proofs/PB-Basic-019.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "a418b54aa161851db81bb76ba8206e49f4bc129e16a41660cdc918ce56fde54c",
+      "loc": 120,
+      "checked_theorems": [
+        "PBBasic019:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic019": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-020",
+      "problem_id": "PB-Basic-020",
+      "file": "proofs/PB-Basic-020.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "09a970d25ef52e36e695197028ead3f3a85dfdcb33a04b4c0119a21b02ccb932",
+      "loc": 118,
+      "checked_theorems": [
+        "PBBasic020:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic020": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-021",
+      "problem_id": "PB-Basic-021",
+      "file": "proofs/PB-Basic-021.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "e7cdc9b73eda5ce71d4a02709dd9e81f1193346a6f06de73cfdaf90484eb5229",
+      "loc": 105,
+      "checked_theorems": [
+        "PBBasic021:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic021": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-022",
+      "problem_id": "PB-Basic-022",
+      "file": "proofs/PB-Basic-022.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "c9d6668d45c5577948b0f973ddd9243728c1db0d33b50b5d779713cb9c527b02",
+      "loc": 196,
+      "checked_theorems": [
+        "PBBasic022:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic022": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-023",
+      "problem_id": "PB-Basic-023",
+      "file": "proofs/PB-Basic-023.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "9e0ea8f1a64ee1bad3f5b7012e2e0bd6afbafbd34b2c5f354031a7e3318020be",
+      "loc": 256,
+      "checked_theorems": [
+        "PBBasic023:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "PBBasic023": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-024",
+      "problem_id": "PB-Basic-024",
+      "file": "proofs/PB-Basic-024.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "07a0b7e1d3d3713d985e2669233d4985e99e9deb92745807a4de26075067c385",
+      "loc": 46,
+      "checked_theorems": [
+        "PBBasic024:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic024": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-025",
+      "problem_id": "PB-Basic-025",
+      "file": "proofs/PB-Basic-025.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "9b62a6e4336d269f9af34dd92f0fd6af1a0a210b13f47a4b45cf9af784855e2c",
+      "loc": 353,
+      "checked_theorems": [
+        "PBBasic025:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic025": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-026",
+      "problem_id": "PB-Basic-026",
+      "file": "proofs/PB-Basic-026.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "ee1a62508e1d9866fc7125a9cc44843f0fb91bf649295d557acfbcda74bcf8fd",
+      "loc": 870,
+      "checked_theorems": [
+        "PBBasic026:exact_expr"
+      ],
+      "checked_orig_decls": 1,
+      "axioms": {
+        "PBBasic026": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-027",
+      "problem_id": "PB-Basic-027",
+      "file": "proofs/PB-Basic-027.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "a3235be24efc32e975288d9b30f9f8f5244c6ac91778c7374f448389b45bce2a",
+      "loc": 551,
+      "checked_theorems": [
+        "PBBasic027:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic027": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-028",
+      "problem_id": "PB-Basic-028",
+      "file": "proofs/PB-Basic-028.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "cd2eb93e6525f23f5984f4117a8b07126100feb04b7e453fefd3d07b8d21cfd5",
+      "loc": 890,
+      "checked_theorems": [
+        "PBBasic028:exact_expr"
+      ],
+      "checked_orig_decls": 0,
+      "axioms": {
+        "PBBasic028": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 1,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-029",
+      "problem_id": "PB-Basic-029",
+      "file": "proofs/PB-Basic-029.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "4e718caa0456b63e71d1600761de0a2a3593be7dab67a23c341fcf5ae8bb18d9",
+      "loc": 1304,
+      "checked_theorems": [
+        "PBBasic029:exact_expr"
+      ],
+      "checked_orig_decls": 9,
+      "axioms": {
+        "PBBasic029": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    },
+    {
+      "uid": "imo_lpb::PB-Basic-030",
+      "problem_id": "PB-Basic-030",
+      "file": "proofs/PB-Basic-030.lean",
+      "toolchain": "v4.27.0",
+      "sha256": "06d9b51fb6835d84d85dace5aeef0d8b5bd8f6c403c5f966f47270005fa5d8b0",
+      "loc": 538,
+      "checked_theorems": [
+        "IsTrapezoid.para:exact_expr",
+        "IsTrapezoid.nodup:exact_expr",
+        "PBBasic030:exact_expr",
+        "IsTrapezoid.order:exact_expr",
+        "IsTrapezoid.ncoll:exact_expr"
+      ],
+      "checked_orig_decls": 4,
+      "axioms": {
+        "PBBasic030": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings_count": 0,
+      "bad_set_options": []
+    }
+  ],
+  "bug_disproofs": []
+}
